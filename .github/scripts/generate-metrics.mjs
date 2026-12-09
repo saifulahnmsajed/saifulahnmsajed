@@ -463,10 +463,10 @@ function buildMetricsSvg(metrics, theme) {
     <line x1="36" y1="60" x2="224" y2="60" stroke="${palette.innerBorder}" stroke-width="1"/>
 
     <g font-size="12.5">
-      <text x="36" y="92" fill="${palette.muted}">Contributions</text>
+      <text x="36" y="92" fill="${palette.muted}">Contributions (12m)</text>
       <text x="224" y="92" text-anchor="end" fill="${palette.cyan}" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700">${metrics.totalContributions}</text>
 
-      <text x="36" y="126" fill="${palette.muted}">Repositories</text>
+      <text x="36" y="126" fill="${palette.muted}">Public (Non-Fork)</text>
       <text x="224" y="126" text-anchor="end" fill="${palette.text}" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700">${metrics.publicRepos}</text>
 
       <text x="36" y="160" fill="${palette.muted}">Followers</text>
