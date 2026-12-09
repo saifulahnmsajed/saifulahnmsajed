@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 268" width="920" height="268" role="img" aria-label="Saiful Ahnm Sajed — Full-Stack and Systems Developer">
+  <defs>
+    <linearGradient id="accentGradLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <radialGradient id="glowCyanLight" cx="84%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.12"/>
+      <stop offset="55%" stop-color="#10B981" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gridLight" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#E2E8F0" stroke-width="1" stroke-opacity="0.75"/>
+    </pattern>
+    <clipPath id="cardClipLight">
+      <rect x="1" y="1" width="918" height="266" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClipLight)">
+    <rect width="920" height="268" fill="#F8FAFC"/>
+    <rect width="920" height="268" fill="url(#gridLight)"/>
+    <rect width="920" height="268" fill="url(#glowCyanLight)"/>
+
+    <!-- Subtle Systems Topology (Right Side) -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 600 0 L 600 58 L 650 108 L 748 108 L 792 64 L 920 64" stroke="#CBD5E1" stroke-width="1.8"/>
+      <path d="M 664 268 L 664 196 L 710 150 L 828 150 L 872 194 L 920 194" stroke="#CBD5E1" stroke-width="1.8"/>
+      <path d="M 718 0 L 718 40 L 758 80 L 866 80" stroke="#0EA5E9" stroke-opacity="0.35" stroke-width="1.4"/>
+      <path d="M 622 224 L 732 224 L 770 186 L 892 186" stroke="#10B981" stroke-opacity="0.35" stroke-width="1.4"/>
+
+      <rect x="742" y="94" width="118" height="72" rx="9" fill="#FFFFFF" fill-opacity="0.92" stroke="#CBD5E1" stroke-width="1"/>
+      <line x1="758" y1="115" x2="818" y2="115" stroke="#0284C7" stroke-width="2"/>
+      <line x1="758" y1="131" x2="842" y2="131" stroke="#94A3B8" stroke-width="2"/>
+      <line x1="758" y1="147" x2="804" y2="147" stroke="#059669" stroke-width="2"/>
+
+      <circle cx="650" cy="108" r="3.5" fill="#0284C7"/>
+      <circle cx="710" cy="150" r="3.5" fill="#059669"/>
+      <circle cx="866" cy="80" r="3" fill="#0284C7" fill-opacity="0.7"/>
+      <circle cx="770" cy="186" r="3" fill="#059669" fill-opacity="0.7"/>
+    </g>
+
+    <!-- Editorial Typography -->
+    <g font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+      <rect x="48" y="38" width="268" height="28" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <circle cx="66" cy="52" r="4" fill="#059669">
+        <animate attributeName="opacity" values="1;0.35;1" dur="3.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="80" y="56.5" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.2">
+        SAIFULAHNMSAJED · FENI, BD
+      </text>
+
+      <text x="48" y="116" fill="#0F172A" font-size="39" font-weight="700" letter-spacing="-0.7">
+        Saiful Ahnm Sajed
+      </text>
+
+      <text x="48" y="152" fill="#0284C7" font-size="17.5" font-weight="600">
+        Full-Stack &amp; Systems Developer
+        <tspan fill="#94A3B8" font-weight="400">  |  </tspan>
+        <tspan fill="#334155" font-weight="500">Software Engineering Enthusiast</tspan>
+      </text>
+
+      <rect x="48" y="174" width="104" height="3" rx="1.5" fill="url(#accentGradLight)"/>
+
+      <text x="48" y="218" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">
+        <tspan fill="#0284C7">01</tspan> TypeScript · React · Expo
+        <tspan fill="#CBD5E1">  |  </tspan>
+        <tspan fill="#059669">02</tspan> Linux cgroups v2 · PSI
+        <tspan fill="#CBD5E1">  |  </tspan>
+        <tspan fill="#0284C7">03</tspan> C++ · Java · DSA
+      </text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="918" height="266" rx="14" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
+</svg>

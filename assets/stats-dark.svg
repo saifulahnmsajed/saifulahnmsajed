@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 246" width="920" height="246" role="img" aria-label="GitHub Analytics and Language Distribution for saifulahnmsajed">
+  <defs>
+    <linearGradient id="areaGrad-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="strokeGrad-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <clipPath id="langBarClip-dark">
+      <rect x="632" y="74" width="248" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+
+  <g font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <rect x="1" y="1" width="918" height="244" rx="14" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+
+    <!-- Left Panel: GitHub Snapshot -->
+    <rect x="18" y="18" width="224" height="210" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <text x="36" y="46" fill="#F8FAFC" font-size="14.5" font-weight="600">GitHub Overview</text>
+    <line x1="36" y1="60" x2="224" y2="60" stroke="#334155" stroke-width="1"/>
+
+    <g font-size="12.5">
+      <text x="36" y="92" fill="#94A3B8">Contributions</text>
+      <text x="224" y="92" text-anchor="end" fill="#0EA5E9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700">255</text>
+
+      <text x="36" y="126" fill="#94A3B8">Repositories</text>
+      <text x="224" y="126" text-anchor="end" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700">33</text>
+
+      <text x="36" y="160" fill="#94A3B8">Followers</text>
+      <text x="224" y="160" text-anchor="end" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700">3</text>
+
+      <text x="36" y="194" fill="#94A3B8">Stars / Forks</text>
+      <text x="224" y="194" text-anchor="end" fill="#10B981" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700">0 / 1</text>
+    </g>
+
+    <!-- Center Panel: 12-Month Contribution Activity -->
+    <rect x="256" y="18" width="348" height="210" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <text x="276" y="46" fill="#F8FAFC" font-size="14.5" font-weight="600">Activity (12m)</text>
+    <text x="584" y="46" text-anchor="end" fill="#10B981" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Peak: 162 (Nov)</text>
+
+    <line x1="278" y1="72" x2="582" y2="72" stroke="#334155" stroke-dasharray="3 4" stroke-width="1"/>
+    <line x1="278" y1="129" x2="582" y2="129" stroke="#334155" stroke-dasharray="3 4" stroke-width="1"/>
+    <line x1="278" y1="186" x2="582" y2="186" stroke="#334155" stroke-width="1"/>
+
+    <path d="M 278.0 186.0 L 305.6 186.0 L 333.3 183.2 L 360.9 186.0 L 388.5 181.8 L 416.2 179.0 L 443.8 186.0 L 471.5 186.0 L 499.1 181.8 L 526.7 186.0 L 554.4 72.0 L 582.0 138.9 L 582.0 186.0 L 278.0 186.0 Z" fill="url(#areaGrad-dark)"/>
+    <path d="M 278.0 186.0 L 305.6 186.0 L 333.3 183.2 L 360.9 186.0 L 388.5 181.8 L 416.2 179.0 L 443.8 186.0 L 471.5 186.0 L 499.1 181.8 L 526.7 186.0 L 554.4 72.0 L 582.0 138.9" fill="none" stroke="url(#strokeGrad-dark)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="554.4" cy="72.0" r="4.5" fill="#10B981" stroke="#1E293B" stroke-width="2"/>
+    <text x="278.0" y="208" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Jan</text><text x="333.3" y="208" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Mar</text><text x="388.5" y="208" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">May</text><text x="443.8" y="208" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Jul</text><text x="499.1" y="208" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Sep</text><text x="554.4" y="208" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Nov</text><text x="582.0" y="208" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Dec</text>
+
+    <!-- Right Panel: Top Languages -->
+    <rect x="618" y="18" width="284" height="210" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <text x="632" y="46" fill="#F8FAFC" font-size="14.5" font-weight="600">Languages</text>
+    <text x="880" y="46" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">By Repo</text>
+
+    <g clip-path="url(#langBarClip-dark)">
+      <rect x="632.0" y="74" width="130.5" height="10" fill="#E34C26"/><rect x="762.5" y="74" width="52.2" height="10" fill="#563D7C"/><rect x="814.7" y="74" width="26.1" height="10" fill="#F1E05A"/><rect x="840.8" y="74" width="13.1" height="10" fill="#3178C6"/><rect x="853.9" y="74" width="13.1" height="10" fill="#3572A5"/><rect x="866.9" y="74" width="13.1" height="10" fill="#F34B7D"/>
+    </g>
+    
+      <circle cx="637" cy="108" r="4.5" fill="#E34C26"/>
+      <text x="647" y="112" fill="#F8FAFC" font-size="12" font-weight="500">HTML</text>
+      <text x="752" y="112" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">53%</text>
+    
+      <circle cx="765" cy="108" r="4.5" fill="#563D7C"/>
+      <text x="775" y="112" fill="#F8FAFC" font-size="12" font-weight="500">CSS / SCSS</text>
+      <text x="880" y="112" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">21%</text>
+    
+      <circle cx="637" cy="136" r="4.5" fill="#F1E05A"/>
+      <text x="647" y="140" fill="#F8FAFC" font-size="12" font-weight="500">JavaScript</text>
+      <text x="752" y="140" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">11%</text>
+    
+      <circle cx="765" cy="136" r="4.5" fill="#3178C6"/>
+      <text x="775" y="140" fill="#F8FAFC" font-size="12" font-weight="500">TypeScript</text>
+      <text x="880" y="140" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">5%</text>
+    
+      <circle cx="637" cy="164" r="4.5" fill="#3572A5"/>
+      <text x="647" y="168" fill="#F8FAFC" font-size="12" font-weight="500">Python</text>
+      <text x="752" y="168" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">5%</text>
+    
+      <circle cx="765" cy="164" r="4.5" fill="#F34B7D"/>
+      <text x="775" y="168" fill="#F8FAFC" font-size="12" font-weight="500">C++</text>
+      <text x="880" y="168" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">5%</text>
+    
+
+    <text x="880" y="212" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Verified Snapshot · Syncs via Actions</text>
+  </g>
+</svg>

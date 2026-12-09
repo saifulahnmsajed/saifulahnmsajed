@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 212 44" width="212" height="44" role="img" aria-label="X / Twitter: @saifulahnmsajed">
+  <rect x="1" y="1" width="210" height="42" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+  <path d="M 14 14 L 20.8 22.8 L 13.8 30 M 30 14 L 22.8 21.8 L 30.2 30 M 14 14 L 18 14 L 30.2 30 L 26.2 30 Z" fill="none" stroke="#F8FAFC" stroke-width="1.6" stroke-linejoin="round"/>
+  <text x="42" y="19" fill="#F8FAFC" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600">X / Twitter</text>
+  <text x="42" y="33.5" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">@saifulahnmsajed</text>
+</svg>
