@@ -86,9 +86,9 @@ A responsive multi-section architecture studio landing page crafted with semanti
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=saifulahnmsajed&hide_border=false&background=0F172A&border=1E293B&stroke=1E293B&ring=0EA5E9&fire=10B981&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=0EA5E9&sideLabels=94A3B8&dates=64748B" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=saifulahnmsajed&hide_border=false&background=F8FAFC&border=CBD5E1&stroke=E2E8F0&ring=0284C7&fire=059669&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=0284C7&sideLabels=475569&dates=64748B" />
-    <img alt="Saiful Ahnm Sajed Contribution Streak" src="https://streak-stats.demolab.com?user=saifulahnmsajed&hide_border=false&background=0F172A&border=1E293B&stroke=1E293B&ring=0EA5E9&fire=10B981&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=0EA5E9&sideLabels=94A3B8&dates=64748B" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=saifulahnmsajed&hide_border=false&disable_animations=true&background=0F172A&border=1E293B&stroke=1E293B&ring=0EA5E9&fire=10B981&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=0EA5E9&sideLabels=94A3B8&dates=64748B" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=saifulahnmsajed&hide_border=false&disable_animations=true&background=F8FAFC&border=CBD5E1&stroke=E2E8F0&ring=0284C7&fire=059669&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=0284C7&sideLabels=475569&dates=64748B" />
+    <img alt="Saiful Ahnm Sajed Contribution Streak" src="https://streak-stats.demolab.com?user=saifulahnmsajed&hide_border=false&disable_animations=true&background=0F172A&border=1E293B&stroke=1E293B&ring=0EA5E9&fire=10B981&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=0EA5E9&sideLabels=94A3B8&dates=64748B" />
   </picture>
 </p>
 
