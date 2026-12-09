@@ -22,10 +22,10 @@
     <line x1="36" y1="60" x2="224" y2="60" stroke="#E2E8F0" stroke-width="1"/>
 
     <g font-size="12.5">
-      <text x="36" y="92" fill="#475569">Contributions</text>
-      <text x="224" y="92" text-anchor="end" fill="#0284C7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700">264</text>
+      <text x="36" y="92" fill="#475569">Contributions (12m)</text>
+      <text x="224" y="92" text-anchor="end" fill="#0284C7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700">266</text>
 
-      <text x="36" y="126" fill="#475569">Repositories</text>
+      <text x="36" y="126" fill="#475569">Public (Non-Fork)</text>
       <text x="224" y="126" text-anchor="end" fill="#0F172A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700">33</text>
 
       <text x="36" y="160" fill="#475569">Followers</text>
@@ -44,8 +44,8 @@
     <line x1="278" y1="129" x2="582" y2="129" stroke="#E2E8F0" stroke-dasharray="3 4" stroke-width="1"/>
     <line x1="278" y1="186" x2="582" y2="186" stroke="#E2E8F0" stroke-width="1"/>
 
-    <path d="M 278.0 186.0 L 305.6 186.0 L 333.3 183.2 L 360.9 186.0 L 388.5 181.8 L 416.2 179.0 L 443.8 186.0 L 471.5 186.0 L 499.1 181.8 L 526.7 186.0 L 554.4 72.0 L 582.0 141.7 L 582.0 186.0 L 278.0 186.0 Z" fill="url(#areaGrad-light)"/>
-    <path d="M 278.0 186.0 L 305.6 186.0 L 333.3 183.2 L 360.9 186.0 L 388.5 181.8 L 416.2 179.0 L 443.8 186.0 L 471.5 186.0 L 499.1 181.8 L 526.7 186.0 L 554.4 72.0 L 582.0 141.7" fill="none" stroke="url(#strokeGrad-light)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 278.0 186.0 L 305.6 186.0 L 333.3 183.2 L 360.9 186.0 L 388.5 181.8 L 416.2 179.0 L 443.8 186.0 L 471.5 186.0 L 499.1 181.8 L 526.7 186.0 L 554.4 72.0 L 582.0 140.3 L 582.0 186.0 L 278.0 186.0 Z" fill="url(#areaGrad-light)"/>
+    <path d="M 278.0 186.0 L 305.6 186.0 L 333.3 183.2 L 360.9 186.0 L 388.5 181.8 L 416.2 179.0 L 443.8 186.0 L 471.5 186.0 L 499.1 181.8 L 526.7 186.0 L 554.4 72.0 L 582.0 140.3" fill="none" stroke="url(#strokeGrad-light)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
     <circle cx="554.4" cy="72.0" r="4.5" fill="#059669" stroke="#FFFFFF" stroke-width="2"/>
     <text x="278.0" y="208" text-anchor="middle" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Jan</text><text x="333.3" y="208" text-anchor="middle" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Mar</text><text x="388.5" y="208" text-anchor="middle" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">May</text><text x="443.8" y="208" text-anchor="middle" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Jul</text><text x="499.1" y="208" text-anchor="middle" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Sep</text><text x="554.4" y="208" text-anchor="middle" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Nov</text><text x="582.0" y="208" text-anchor="middle" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Dec</text>
 
